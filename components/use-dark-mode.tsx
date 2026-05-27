@@ -1,0 +1,18 @@
+"use client";
+
+import { useTheme } from "next-themes";
+import { useEffect, useState } from "react";
+
+export function useDarkMode() {
+  const { theme, setTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  const isDark = mounted ? theme === "dark" : true;
+  const toggleTheme = () => setTheme(isDark ? "light" : "dark");
+
+  return { isDark, toggleTheme, mounted };
+}
