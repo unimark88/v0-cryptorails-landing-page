@@ -458,7 +458,7 @@ function MobileMenu({ isDark, setIsDark }: { isDark: boolean; setIsDark: (v: boo
         
         <nav className="flex flex-1 flex-col gap-1 p-6">
           {mobileMenuLinks.map((link) => (
-            <a
+            <Link
               key={link.href}
               href={link.href}
               className={cn(
@@ -473,7 +473,7 @@ function MobileMenu({ isDark, setIsDark }: { isDark: boolean; setIsDark: (v: boo
               }}
             >
               {link.label}
-            </a>
+            </Link>
           ))}
         </nav>
         
