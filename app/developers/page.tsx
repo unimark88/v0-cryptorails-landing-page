@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { DevelopersContent } from "./developers-content";
 
 export const metadata: Metadata = {
   title: "Crypto Payment API Documentation | Developer Resources | CryptoRails",
