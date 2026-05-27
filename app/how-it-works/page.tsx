@@ -243,6 +243,11 @@ export default function HowItWorksPage() {
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-400">
             No blockchain expertise required. No complex infrastructure to manage. Just a simple API that handles everything from wallet creation to fund consolidation.
           </p>
+          <div className="mx-auto mt-10 max-w-4xl text-left">
+            <p className="text-sm leading-7 text-slate-400 sm:text-base sm:leading-8">
+              Integrating cryptocurrency payments into your business has traditionally been a complex undertaking requiring specialized blockchain knowledge, dedicated infrastructure, and months of development time. CryptoRails eliminates these barriers by providing a complete, production-ready payment infrastructure that you can integrate in a single afternoon. Our platform handles the intricate details of blockchain interaction, wallet management, and transaction monitoring so your team can focus on what matters most: building your product and serving your customers. Whether you are a payment processor looking to offer crypto acceptance to merchants, an exchange needing wallet-per-user infrastructure, or a marketplace wanting to accept global payments, our four-step process remains the same. You start by generating segregated wallets through our API, each wallet uniquely assigned to your users or merchants for clear fund attribution. When payments arrive, our monitoring system detects them within seconds across all supported blockchain networks, triggering webhooks to notify your application in real-time. Every transaction is logged with complete audit trails including timestamps, confirmation counts, and sender information. Finally, our automated consolidation system sweeps funds from individual wallets to your central treasury on your schedule, optimizing for network fees and maintaining complete traceability. The entire process is secured by enterprise-grade infrastructure with 99.99% uptime, multi-signature security options, and compliance-ready reporting. No node management, no blockchain synchronization headaches, no sleepless nights worrying about missed transactions. Just reliable crypto payment infrastructure that scales with your business from day one.
+            </p>
+          </div>
         </div>
       </section>
 
