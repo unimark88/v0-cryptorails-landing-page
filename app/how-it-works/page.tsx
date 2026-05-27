@@ -240,9 +240,22 @@ export default function HowItWorksPage() {
             From Zero to Accepting Crypto
             <span className="mt-2 block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">In One Afternoon</span>
           </h1>
-          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-400">
-            No blockchain expertise required. No complex infrastructure to manage. Just a simple API that handles everything from wallet creation to fund consolidation.
-          </p>
+          <div className="mx-auto mt-8 max-w-4xl">
+            <div className="space-y-4 text-xs leading-6 text-slate-400 sm:text-sm sm:leading-7">
+              <p>
+                No blockchain expertise required. No complex infrastructure to manage. Just a simple API that handles everything from wallet creation to fund consolidation.
+              </p>
+              <p>
+                Integrating cryptocurrency payments has traditionally required specialized blockchain knowledge, dedicated infrastructure, and months of development. CryptoRails eliminates these barriers with a complete, production-ready payment infrastructure you can integrate in a single afternoon. Our platform handles blockchain interaction, wallet management, and transaction monitoring so your team can focus on building your product.
+              </p>
+              <p>
+                Whether you are a payment processor, exchange, or marketplace, our four-step process remains the same: generate segregated wallets through our API, receive real-time webhook notifications when payments arrive, track every transaction with complete audit trails, and automatically consolidate funds to your treasury on your schedule.
+              </p>
+              <p>
+                The entire process is secured by enterprise-grade infrastructure with 99.99% uptime, multi-signature security, and compliance-ready reporting. No node management, no synchronization headaches. Just reliable crypto payment infrastructure that scales with your business.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
