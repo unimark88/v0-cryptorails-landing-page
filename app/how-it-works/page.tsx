@@ -240,10 +240,21 @@ export default function HowItWorksPage() {
             From Zero to Accepting Crypto
             <span className="mt-2 block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">In One Afternoon</span>
           </h1>
-          <div className="mx-auto mt-8 max-w-4xl text-left">
-            <p className="text-xs leading-6 text-slate-400 sm:text-sm sm:leading-7">
-              No blockchain expertise required. No complex infrastructure to manage. Just a simple API that handles everything from wallet creation to fund consolidation. Integrating cryptocurrency payments into your business has traditionally been a complex undertaking requiring specialized blockchain knowledge, dedicated infrastructure, and months of development time. CryptoRails eliminates these barriers by providing a complete, production-ready payment infrastructure that you can integrate in a single afternoon. Our platform handles the intricate details of blockchain interaction, wallet management, and transaction monitoring so your team can focus on what matters most: building your product and serving your customers. Whether you are a payment processor looking to offer crypto acceptance to merchants, an exchange needing wallet-per-user infrastructure, or a marketplace wanting to accept global payments, our four-step process remains the same. You start by generating segregated wallets through our API, each wallet uniquely assigned to your users or merchants for clear fund attribution. When payments arrive, our monitoring system detects them within seconds across all supported blockchain networks, triggering webhooks to notify your application in real-time. Every transaction is logged with complete audit trails including timestamps, confirmation counts, and sender information. Finally, our automated consolidation system sweeps funds from individual wallets to your central treasury on your schedule, optimizing for network fees and maintaining complete traceability. The entire process is secured by enterprise-grade infrastructure with 99.99% uptime, multi-signature security options, and compliance-ready reporting. No node management, no blockchain synchronization headaches, no sleepless nights worrying about missed transactions. Just reliable crypto payment infrastructure that scales with your business from day one.
-            </p>
+          <div className="mx-auto mt-8 max-w-4xl">
+            <div className="space-y-4 text-xs leading-6 text-slate-400 sm:text-sm sm:leading-7">
+              <p>
+                No blockchain expertise required. No complex infrastructure to manage. Just a simple API that handles everything from wallet creation to fund consolidation.
+              </p>
+              <p>
+                Integrating cryptocurrency payments has traditionally required specialized blockchain knowledge, dedicated infrastructure, and months of development. CryptoRails eliminates these barriers with a complete, production-ready payment infrastructure you can integrate in a single afternoon. Our platform handles blockchain interaction, wallet management, and transaction monitoring so your team can focus on building your product.
+              </p>
+              <p>
+                Whether you are a payment processor, exchange, or marketplace, our four-step process remains the same: generate segregated wallets through our API, receive real-time webhook notifications when payments arrive, track every transaction with complete audit trails, and automatically consolidate funds to your treasury on your schedule.
+              </p>
+              <p>
+                The entire process is secured by enterprise-grade infrastructure with 99.99% uptime, multi-signature security, and compliance-ready reporting. No node management, no synchronization headaches. Just reliable crypto payment infrastructure that scales with your business.
+              </p>
+            </div>
           </div>
         </div>
       </section>
