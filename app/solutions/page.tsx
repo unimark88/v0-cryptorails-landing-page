@@ -148,110 +148,75 @@ const solutions = [
     icon: PaymentProcessorIcon,
     title: "Payment Processors",
     subtitle: "Build Your Crypto Payment Empire",
-    tagline: "For businesses that want to offer crypto payments to their merchants",
-    content: `You want to add crypto to your payment stack but building blockchain infrastructure from scratch takes years and millions in development costs. CryptoRails gives you enterprise-grade crypto payment rails so you can focus on growing your merchant base instead of managing node infrastructure.
+    tagline: "For businesses offering crypto payments to merchants",
+    content: `CryptoRails gives you enterprise-grade crypto payment rails so you can focus on growing your merchant base instead of building blockchain infrastructure from scratch.
 
-As a payment processor, your merchants trust you to handle their money reliably and efficiently. When you add cryptocurrency acceptance to your platform, you need the same level of reliability and professionalism that your merchants expect from traditional payment rails. CryptoRails provides the complete infrastructure layer that lets you offer crypto payments without becoming a blockchain company.
-
-With CryptoRails, you can **launch in weeks, not months**. Skip years of blockchain development because our API handles wallet generation, transaction monitoring, and fund consolidation so your team can focus on merchant acquisition and support. Our platform lets you **scale to millions of merchants** effortlessly. Generate unlimited segregated wallets where each merchant gets dedicated deposit addresses across multiple blockchains, all managed through a single API integration.
-
-Say goodbye to manual spreadsheets with **automatic reconciliation**. Every transaction is automatically attributed to the right merchant with complete audit trails, eliminating the tedious month-end matching process. You also get **multi-chain support out of the box**, supporting Bitcoin, Ethereum, USDT, USDC, and 50+ other assets without building separate integrations for each blockchain network.
-
-Our segregated wallet architecture means every merchant gets their own deposit addresses, making reconciliation automatic and dispute resolution straightforward. You can onboard new merchants in seconds with our API, and they start accepting crypto immediately.`,
+With our platform, you can **launch in weeks, not months** and **scale to millions of merchants** effortlessly. Each merchant gets dedicated deposit addresses across multiple blockchains, all managed through a single API. **Automatic reconciliation** means every transaction is attributed to the right merchant with complete audit trails. Plus, **multi-chain support** for Bitcoin, Ethereum, USDT, USDC, and 50+ assets out of the box.`,
     metrics: [
       { value: "99.99%", label: "Uptime SLA" },
       { value: "50+", label: "Networks" },
       { value: "<1s", label: "Detection" },
     ],
-    useCase: "A payment processor with 10,000 merchants can generate unique deposit addresses for each merchant, automatically track all incoming payments, and consolidate funds into a central treasury with complete attribution and reporting."
   },
   {
     id: "otc-desks",
     icon: OTCIcon,
     title: "OTC Desks",
     subtitle: "Institutional-Grade Client Management",
-    tagline: "For desks handling high-value client transactions",
-    content: `Your clients trust you with large transactions and they expect professional-grade infrastructure with complete transparency. CryptoRails provides the wallet management and audit trails that institutional clients and regulators demand.
+    tagline: "For desks handling high-value transactions",
+    content: `Your institutional clients expect professional-grade infrastructure with complete transparency. CryptoRails provides the wallet management and audit trails that sophisticated investors and regulators demand.
 
-Over-the-counter desks handle some of the largest cryptocurrency transactions in the market. Your clients are sophisticated investors, family offices, and institutions that require bank-grade operational security and complete audit trails for every transaction. Manual wallet management and spreadsheet tracking simply do not meet these standards.
-
-CryptoRails delivers **dedicated wallets per client** where every client gets their own deposit infrastructure with complete segregation. No commingling of funds, ever. This simplifies accounting, improves security, and builds client confidence in your operations. Our platform provides **compliance-ready audit trails** with every transaction logged including timestamps, blockchain confirmations, and complete metadata. Export reports for regulators, auditors, or client requests in seconds.
-
-For your treasury operations, we offer **multi-sig treasury security** where large balances are protected with institutional-grade security policies. Configure approval workflows, spending limits, and multi-signature requirements that match your risk management needs. Your clients also benefit from **real-time client dashboards** giving them visibility into their deposit status with white-label dashboard access. They see their transactions the moment they hit the blockchain.
-
-Every deposit is tracked from the moment it hits the blockchain, with automatic attribution to the correct client account. Our comprehensive reporting satisfies even the most demanding compliance requirements.`,
+Get **dedicated wallets per client** with complete fund segregation, **compliance-ready audit trails** with timestamps and blockchain confirmations, and **multi-sig treasury security** with configurable approval workflows. Your clients see their transactions the moment they hit the blockchain through **real-time dashboards**.`,
     metrics: [
       { value: "$2.8B+", label: "Processed" },
       { value: "100%", label: "Audit Coverage" },
       { value: "Bank-grade", label: "Security" },
     ],
-    useCase: "An OTC desk handling $50M+ monthly volume can provide each institutional client with dedicated deposit addresses, real-time transaction visibility, and comprehensive monthly statements that meet regulatory and audit requirements."
   },
   {
     id: "trading-platforms",
     icon: ExchangeIcon,
     title: "Trading Platforms & Exchanges",
     subtitle: "Seamless User Deposit Experience",
-    tagline: "For platforms that need wallet-per-user deposit infrastructure",
-    content: `Your users expect instant deposits and a smooth experience when they want to start trading. CryptoRails handles wallet generation and deposit tracking so you can focus on building great trading features and growing your user base.
+    tagline: "For platforms needing wallet-per-user infrastructure",
+    content: `Your users expect instant deposits and a smooth experience. CryptoRails handles wallet generation and deposit tracking so you can focus on building great trading features.
 
-Cryptocurrency exchanges and trading platforms live or die by user experience. When a new user signs up, they want to start trading immediately. Any friction in the deposit process means lost users and lost revenue.
-
-CryptoRails provides **instant wallet generation** so every new user gets deposit addresses the moment they complete registration across all supported networks. Zero wait time, zero manual intervention, unlimited scale. Users benefit from **real-time deposit notifications** where they see their funds the moment they arrive on-chain with instant balance updates. Webhook notifications let you trigger in-app alerts, emails, or trading credits automatically.
-
-Security is handled through **automatic hot and cold wallet management**. Intelligent fund management keeps operational liquidity in hot wallets while automatically sweeping excess funds to cold storage. You get security without the operational headache. Our platform also supports **multi-chain deposits unified** where users can deposit the same asset across different networks like USDT on Ethereum, Tron, or Solana. All managed through one integration with automatic reconciliation.
-
-Your engineering team can focus on building trading features instead of managing blockchain infrastructure. Real-time deposit detection means users see their funds within seconds of blockchain confirmation.`,
+**Instant wallet generation** means new users get deposit addresses immediately. **Real-time deposit notifications** let users see funds the moment they arrive on-chain. **Automatic hot/cold management** keeps funds secure while ensuring withdrawal liquidity. Support **multi-chain deposits** for USDT on Ethereum, Tron, or Solana through one integration.`,
     metrics: [
       { value: "1M+", label: "Txns/Month" },
       { value: "Instant", label: "Wallet Gen" },
       { value: "Multi-chain", label: "Support" },
     ],
-    useCase: "A trading platform with 100,000 users can automatically generate deposit addresses for each user, detect deposits in real-time, credit accounts instantly, and maintain secure cold storage without any manual operational overhead."
   },
   {
     id: "marketplaces",
     icon: MarketplaceIcon,
     title: "Marketplaces & E-commerce",
     subtitle: "Crypto Checkout That Just Works",
-    tagline: "For platforms that want to accept crypto from global customers",
-    content: `Your customers want to pay with crypto and your sellers want their money quickly. CryptoRails makes crypto checkout as simple as traditional payments, with automatic reconciliation and seller payouts that just work.
+    tagline: "For platforms accepting crypto globally",
+    content: `Your customers want to pay with crypto and your sellers want their money quickly. CryptoRails makes crypto checkout as simple as traditional payments.
 
-E-commerce marketplaces face unique challenges with cryptocurrency payments. You need to accept payments from buyers, take your marketplace fee, and route the remainder to sellers, all while maintaining accurate records for taxes and disputes. Traditional crypto payment solutions were not built for this complexity.
-
-We deliver a **simple checkout experience** where customers scan a QR code, send payment, and the order is confirmed. No crypto expertise required from your buyers and it works with any wallet app they already use. The platform handles **automatic payment splitting** so you configure your marketplace fee percentage and seller payments are automatically calculated and tracked. Complete transparency for sellers and simplified accounting for your team.
-
-Expand your reach with **global coverage without borders**. Accept payments from customers anywhere in the world with no bank account required, no currency conversion fees, and no failed international transactions. Every transaction has **order-level tracking** where each payment is linked to a specific order with complete audit trail. This makes refund processing, dispute resolution, and customer support straightforward.
-
-CryptoRails provides automatic payment splitting that separates marketplace fees from seller revenue at the transaction level. Each order gets a unique payment address, making refunds and dispute resolution straightforward. Global customers can pay with crypto even if they do not have access to traditional banking, expanding your addressable market significantly.`,
+Offer a **simple checkout experience** where customers scan, pay, and done. **Automatic payment splitting** separates marketplace fees from seller revenue instantly. Accept payments from anywhere with **global reach** - no bank account required. Every payment has **order-level tracking** for easy refunds and dispute resolution.`,
     metrics: [
       { value: "Simple", label: "Integration" },
       { value: "Auto", label: "Reconciliation" },
       { value: "Global", label: "Coverage" },
     ],
-    useCase: "A marketplace with 5,000 sellers can offer crypto checkout to global customers, automatically split each payment between marketplace fee and seller revenue, and provide complete transaction records for tax reporting."
   },
   {
     id: "gaming",
     icon: GamingIcon,
     title: "Gaming & Entertainment",
     subtitle: "Built for Speed and Scale",
-    tagline: "For platforms handling millions of in-game transactions",
-    content: `Games move fast and your payment infrastructure needs to keep up with player expectations. CryptoRails handles high-volume microtransactions with the speed and reliability that gamers demand from modern gaming platforms.
+    tagline: "For high-volume gaming transactions",
+    content: `Games move fast and your payment infrastructure needs to keep up. CryptoRails handles high-volume microtransactions with the speed gamers expect.
 
-Gaming platforms operate at a scale and speed that traditional payment infrastructure struggles to match. Players expect instant transactions when purchasing in-game items, and tournament organizers need to distribute prizes to thousands of winners quickly. Traditional payment rails charge fees that make microtransactions uneconomical, and international players often cannot access local payment methods.
-
-CryptoRails delivers **low-latency transactions** where payments are detected in milliseconds after blockchain confirmation. Players get instant credit for purchases so gameplay is never interrupted by payment processing delays. Our infrastructure is **microtransaction friendly** enabling small purchases without the fee overhead of traditional payment rails. Stablecoin payments on efficient networks make even $1 transactions economically viable.
-
-For competitive gaming, we provide **tournament-ready payouts** where you can distribute prizes to thousands of players in a single batch operation. Automatic wallet generation for winners, configurable payout schedules, and complete audit trails. Players worldwide benefit from **global accessibility** where they can participate and receive payments from any country. No bank account required, no currency conversion delays, no geographic restrictions.
-
-Cryptocurrency solves the problems of high fees and limited payment access, but only if the infrastructure can handle the volume. CryptoRails provides the high-throughput, low-latency transaction detection that gaming platforms require.`,
+**Low-latency transactions** are detected in milliseconds. **Microtransaction friendly** pricing makes even small purchases viable. **Tournament-ready payouts** distribute prizes to thousands of players in a single batch. Players worldwide can participate with **global accessibility** - no bank account needed.`,
     metrics: [
       { value: "High", label: "Throughput" },
       { value: "Low", label: "Latency" },
       { value: "Scalable", label: "Infra" },
     ],
-    useCase: "A gaming platform hosting tournaments can accept entry fees from players worldwide, track individual player accounts, and distribute prize pools to thousands of winners automatically with complete tax reporting."
   },
   {
     id: "fintech",
@@ -259,21 +224,14 @@ Cryptocurrency solves the problems of high fees and limited payment access, but 
     title: "Fintech & Global Businesses",
     subtitle: "Modern Crypto Payment Rails",
     tagline: "For companies building the future of finance",
-    content: `You are building something new and you need infrastructure that can keep up with your vision. CryptoRails provides the crypto payment rails for stablecoin settlement, cross-border payments, and next-generation treasury management.
+    content: `You are building something new and need infrastructure that keeps up. CryptoRails provides crypto payment rails for stablecoin settlement, cross-border payments, and treasury management.
 
-Fintech companies and global businesses are discovering that cryptocurrency rails solve problems that traditional banking cannot. Cross-border payments that take days and cost significant fees can be completed in minutes with stablecoins. Businesses operating in emerging markets can reach customers who have smartphones but not bank accounts. Treasury teams can move funds between entities globally without correspondent banking delays.
-
-CryptoRails enables **stablecoin settlement** where you can move money globally with the stability of fiat and speed of crypto. USDT and USDC settlements complete in minutes instead of days, with significantly lower fees than wire transfers. Our platform helps you **reach the unbanked** because your customers only need a crypto wallet, not a bank account. Expand your addressable market to billions of people who have smartphones but limited access to traditional banking.
-
-We provide **compliance-ready infrastructure** with complete audit trails, transaction monitoring, and reporting tools built for regulatory requirements. Export data for compliance teams, auditors, and regulators as needed. Streamline operations with **treasury automation** featuring automated fund consolidation, multi-entity management, and configurable approval workflows. Reduce manual treasury operations while maintaining complete oversight.
-
-CryptoRails provides the infrastructure layer that makes these use cases possible with enterprise-grade reliability. Our compliance-ready audit trails and reporting tools ensure you can meet regulatory requirements as the landscape evolves.`,
+Enable **stablecoin settlement** that completes in minutes instead of days. **Reach the unbanked** - customers only need a crypto wallet. Our **compliance-ready infrastructure** includes complete audit trails and reporting tools. Streamline operations with **treasury automation** and configurable approval workflows.`,
     metrics: [
       { value: "Enterprise", label: "Grade" },
       { value: "Compliant", label: "Infrastructure" },
       { value: "Global", label: "Reach" },
     ],
-    useCase: "A fintech company serving emerging markets can accept customer payments via crypto, settle with partners using stablecoins, and manage multi-country treasury operations through a single integrated platform."
   },
 ];
 
