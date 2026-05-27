@@ -295,92 +295,94 @@ export default function SolutionsPage() {
     <div className={cn("min-h-screen", isDark ? "bg-[#050816] text-slate-100" : "bg-slate-50 text-slate-800")}>
       {/* Header */}
       <header className={cn("sticky top-0 z-50 border-b backdrop-blur-md", isDark ? "border-slate-800/50 bg-[#050816]/80" : "border-slate-200/50 bg-white/80")}>
-        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 lg:px-8">
+        <div className="mx-auto flex h-14 max-w-7xl items-center justify-between px-4 sm:h-16 sm:px-6 lg:px-8">
           <Link href="/" className="flex items-center gap-1.5">
-            <img src="/logo.png" alt="CryptoRails Logo" width={36} height={36} style={{ width: '36px', height: '36px', minWidth: '36px', minHeight: '36px' }} className="object-contain" />
-            <span className="text-lg font-semibold tracking-tight text-slate-50">CryptoRails</span>
+            <img src="/logo.png" alt="CryptoRails Logo" width={32} height={32} className="h-8 w-8 object-contain sm:h-9 sm:w-9" />
+            <span className="text-base font-semibold tracking-tight text-slate-50 sm:text-lg">CryptoRails</span>
           </Link>
-          <nav className="hidden items-center gap-8 md:flex">
+          <nav className="hidden items-center gap-6 md:flex lg:gap-8">
             <Link href="/product" className="text-sm font-medium text-slate-300 hover:text-white transition">Product</Link>
             <Link href="/how-it-works" className="text-sm font-medium text-slate-300 hover:text-white transition">How it works</Link>
             <Link href="/solutions" className="text-sm font-medium text-blue-400">Solutions</Link>
             <Link href="/developers" className="text-sm font-medium text-slate-300 hover:text-white transition">Developers</Link>
             <Link href="/faq" className="text-sm font-medium text-slate-300 hover:text-white transition">FAQ</Link>
           </nav>
-          <Link href="/#contact" className="rounded-lg bg-gradient-to-r from-blue-600 to-cyan-500 px-4 py-2 text-sm font-medium text-white transition hover:opacity-90">
+          <Link href="/#contact" className="rounded-lg bg-gradient-to-r from-blue-600 to-cyan-500 px-3 py-1.5 text-xs font-medium text-white transition hover:opacity-90 sm:px-4 sm:py-2 sm:text-sm">
             Contact Sales
           </Link>
         </div>
       </header>
 
       {/* Hero */}
-      <section className="relative mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
+      <section className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
         <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute -top-40 left-1/4 h-[500px] w-[500px] rounded-full bg-gradient-to-br from-blue-500/10 to-transparent blur-3xl" />
-          <div className="absolute -bottom-40 right-1/4 h-[400px] w-[400px] rounded-full bg-gradient-to-br from-cyan-500/10 to-transparent blur-3xl" />
+          <div className="absolute -top-40 left-1/4 h-[300px] w-[300px] rounded-full bg-gradient-to-br from-blue-500/10 to-transparent blur-3xl sm:h-[500px] sm:w-[500px]" />
+          <div className="absolute -bottom-40 right-1/4 h-[250px] w-[250px] rounded-full bg-gradient-to-br from-cyan-500/10 to-transparent blur-3xl sm:h-[400px] sm:w-[400px]" />
         </div>
         <div className="relative text-center">
-          <div className="mx-auto mb-6 inline-flex items-center gap-2 rounded-full border border-blue-500/20 bg-blue-500/10 px-4 py-2">
-            <span className="text-sm font-medium text-cyan-300">Industry-specific solutions</span>
+          <div className="mx-auto mb-4 inline-flex items-center gap-2 rounded-full border border-blue-500/20 bg-blue-500/10 px-3 py-1.5 sm:mb-6 sm:px-4 sm:py-2">
+            <span className="text-xs font-medium text-cyan-300 sm:text-sm">Industry-specific solutions</span>
           </div>
-          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
+          <h1 className="text-2xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
             Crypto Payments Built for
-            <span className="mt-2 block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">Your Industry</span>
+            <span className="mt-1 block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent sm:mt-2">Your Industry</span>
           </h1>
-          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-400">
+          <p className="mx-auto mt-4 max-w-2xl text-sm leading-6 text-slate-400 sm:mt-6 sm:text-base sm:leading-7">
             Every business is different. That is why CryptoRails is designed to adapt to your specific needs, whether you are running an exchange, marketplace, or fintech startup.
           </p>
         </div>
 
-        {/* Quick navigation */}
-        <div className="mt-12 flex flex-wrap justify-center gap-3">
-          {solutions.map((solution) => (
-            <a
-              key={solution.id}
-              href={`#${solution.id}`}
-              className="rounded-full border border-slate-700 bg-slate-800/50 px-4 py-2 text-sm font-medium text-slate-300 transition hover:border-slate-600 hover:bg-slate-800"
-            >
-              {solution.title}
-            </a>
-          ))}
+        {/* Quick navigation - horizontal scroll on mobile */}
+        <div className="mt-8 -mx-4 px-4 overflow-x-auto sm:mx-0 sm:px-0 sm:mt-10 sm:overflow-visible">
+          <div className="flex gap-2 pb-2 sm:flex-wrap sm:justify-center sm:gap-3 sm:pb-0">
+            {solutions.map((solution) => (
+              <a
+                key={solution.id}
+                href={`#${solution.id}`}
+                className="flex-shrink-0 rounded-full border border-slate-700 bg-slate-800/50 px-3 py-1.5 text-xs font-medium text-slate-300 transition hover:border-slate-600 hover:bg-slate-800 sm:px-4 sm:py-2 sm:text-sm"
+              >
+                {solution.title}
+              </a>
+            ))}
+          </div>
         </div>
       </section>
 
       {/* Solutions */}
-      <section className="mx-auto max-w-7xl px-6 py-8 lg:px-8">
-        <div className="space-y-32">
+      <section className="mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
+        <div className="space-y-16 sm:space-y-24 lg:space-y-32">
           {solutions.map((solution, index) => (
-            <div key={solution.id} id={solution.id} className="scroll-mt-24">
-              <div className={cn("grid gap-12 lg:grid-cols-2 lg:gap-20 items-start", index % 2 === 1 && "lg:[&>*:first-child]:order-2")}>
+            <div key={solution.id} id={solution.id} className="scroll-mt-20">
+              <div className={cn("grid gap-6 lg:grid-cols-2 lg:gap-16 items-start", index % 2 === 1 && "lg:[&>*:first-child]:order-2")}>
                 {/* Content */}
                 <div>
                   <div className="inline-flex items-center gap-2 rounded-full border border-cyan-500/20 bg-cyan-500/10 px-2.5 py-0.5 text-[10px] font-medium text-cyan-400">
                     {solution.tagline}
                   </div>
-                  <h2 className="mt-3 text-xl font-bold tracking-tight">{solution.title}</h2>
-                  <p className="mt-0.5 text-sm text-cyan-400">{solution.subtitle}</p>
+                  <h2 className="mt-2 text-lg font-bold tracking-tight sm:mt-3 sm:text-xl">{solution.title}</h2>
+                  <p className="mt-0.5 text-xs text-cyan-400 sm:text-sm">{solution.subtitle}</p>
                   
                   {/* Content paragraphs with bold keywords */}
-                  <div className="mt-4 space-y-2.5">
+                  <div className="mt-3 space-y-2 sm:mt-4 sm:space-y-2.5">
                     {solution.content.split('\n\n').map((paragraph, pIndex) => (
-                      <p key={pIndex} className="text-xs leading-5 text-slate-400">
+                      <p key={pIndex} className="text-[11px] leading-[1.6] text-slate-400 sm:text-xs sm:leading-5">
                         {renderContent(paragraph)}
                       </p>
                     ))}
                   </div>
                 </div>
 
-                {/* Visual */}
-                <div className="relative">
-                  <div className="sticky top-24 rounded-2xl border border-slate-800 bg-gradient-to-br from-slate-900 to-slate-800/50 p-8">
+                {/* Visual - smaller on mobile */}
+                <div className="relative order-first lg:order-none">
+                  <div className="rounded-xl border border-slate-800 bg-gradient-to-br from-slate-900 to-slate-800/50 p-4 sm:rounded-2xl sm:p-6 lg:sticky lg:top-24 lg:p-8">
                     <div className="flex justify-center">
-                      <solution.icon className="h-40 w-40" />
+                      <solution.icon className="h-20 w-20 sm:h-28 sm:w-28 lg:h-40 lg:w-40" />
                     </div>
-                    <div className="mt-8 grid grid-cols-3 gap-4">
+                    <div className="mt-4 grid grid-cols-3 gap-2 sm:mt-6 sm:gap-4 lg:mt-8">
                       {solution.metrics.map((metric) => (
                         <div key={metric.label} className="text-center">
-                          <div className="text-2xl font-bold bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">{metric.value}</div>
-                          <div className="mt-1 text-xs text-slate-500">{metric.label}</div>
+                          <div className="text-base font-bold bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent sm:text-xl lg:text-2xl">{metric.value}</div>
+                          <div className="mt-0.5 text-[10px] text-slate-500 sm:mt-1 sm:text-xs">{metric.label}</div>
                         </div>
                       ))}
                     </div>
@@ -393,18 +395,18 @@ export default function SolutionsPage() {
       </section>
 
       {/* CTA */}
-      <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
-        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-blue-600/20 to-cyan-600/20 p-12 text-center">
+      <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+        <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-blue-600/20 to-cyan-600/20 p-6 text-center sm:rounded-3xl sm:p-10 lg:p-12">
           <div className="relative">
-            <h2 className="text-3xl font-bold">Not Sure Which Solution Fits?</h2>
-            <p className="mx-auto mt-4 max-w-xl text-slate-400">
+            <h2 className="text-xl font-bold sm:text-2xl lg:text-3xl">Not Sure Which Solution Fits?</h2>
+            <p className="mx-auto mt-3 max-w-xl text-xs text-slate-400 sm:mt-4 sm:text-sm">
               Our team has helped hundreds of businesses find the right crypto payment setup. Let us help you too.
             </p>
-            <div className="mt-8 flex flex-wrap justify-center gap-4">
-              <Link href="/#contact" className="rounded-lg bg-gradient-to-r from-blue-600 to-cyan-500 px-6 py-3 font-medium text-white transition hover:opacity-90">
+            <div className="mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-4">
+              <Link href="/#contact" className="rounded-lg bg-gradient-to-r from-blue-600 to-cyan-500 px-5 py-2.5 text-sm font-medium text-white transition hover:opacity-90">
                 Schedule a Consultation
               </Link>
-              <Link href="/product" className="rounded-lg border border-slate-600 bg-slate-800/50 px-6 py-3 font-medium text-slate-300 transition hover:bg-slate-800">
+              <Link href="/product" className="rounded-lg border border-slate-600 bg-slate-800/50 px-5 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-slate-800">
                 Explore All Features
               </Link>
             </div>
@@ -413,14 +415,14 @@ export default function SolutionsPage() {
       </section>
 
       {/* Footer */}
-      <footer className="border-t border-slate-800 py-12">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
+      <footer className="border-t border-slate-800 py-8 sm:py-12">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col items-center justify-between gap-3 sm:flex-row sm:gap-4">
             <Link href="/" className="flex items-center gap-1.5">
-              <img src="/logo.png" alt="CryptoRails Logo" width={36} height={36} className="h-9 w-9 object-contain" />
-              <span className="text-lg font-semibold text-slate-50">CryptoRails</span>
+              <img src="/logo.png" alt="CryptoRails Logo" width={32} height={32} className="h-8 w-8 object-contain sm:h-9 sm:w-9" />
+              <span className="text-base font-semibold text-slate-50 sm:text-lg">CryptoRails</span>
             </Link>
-            <p className="text-sm text-slate-500">© 2024 CryptoRails. All rights reserved.</p>
+            <p className="text-xs text-slate-500 sm:text-sm">© 2024 CryptoRails. All rights reserved.</p>
           </div>
         </div>
       </footer>
