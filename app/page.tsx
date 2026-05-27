@@ -760,6 +760,17 @@ export default function CryptoRailsLandingPage() {
             "Crypto payment gateway infrastructure for global businesses.",
         },
         {
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            {
+              "@type": "ListItem",
+              position: 1,
+              name: "Home",
+              item: "https://cryptorails.tech",
+            },
+          ],
+        },
+        {
           "@type": "FAQPage",
           mainEntity: faqs.map((faq) => ({
             "@type": "Question",
