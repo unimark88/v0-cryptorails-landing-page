@@ -357,39 +357,16 @@ export default function SolutionsPage() {
                   <div className="inline-flex items-center gap-2 rounded-full border border-cyan-500/20 bg-cyan-500/10 px-3 py-1 text-xs font-medium text-cyan-400">
                     {solution.tagline}
                   </div>
-                  <h2 className="mt-4 text-3xl font-bold tracking-tight">{solution.title}</h2>
-                  <p className="mt-1 text-lg text-cyan-400">{solution.subtitle}</p>
+                  <h2 className="mt-4 text-2xl font-bold tracking-tight">{solution.title}</h2>
+                  <p className="mt-1 text-base text-cyan-400">{solution.subtitle}</p>
                   
                   {/* Content paragraphs with bold keywords */}
-                  <div className="mt-6 space-y-4">
+                  <div className="mt-5 space-y-3">
                     {solution.content.split('\n\n').map((paragraph, pIndex) => (
-                      <p key={pIndex} className="leading-7 text-slate-400">
+                      <p key={pIndex} className="text-sm leading-6 text-slate-400">
                         {renderContent(paragraph)}
                       </p>
                     ))}
-                  </div>
-
-                  {/* Use Case */}
-                  <div className="mt-8 rounded-xl border border-blue-500/20 bg-blue-500/5 p-5">
-                    <div className="flex items-center gap-2 text-sm font-medium text-blue-400">
-                      <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                      </svg>
-                      Example Use Case
-                    </div>
-                    <p className="mt-2 text-sm leading-6 text-slate-400">{solution.useCase}</p>
-                  </div>
-
-                  <div className="mt-8">
-                    <Link 
-                      href="/#contact" 
-                      className="inline-flex items-center gap-2 text-sm font-medium text-cyan-400 hover:text-cyan-300 transition"
-                    >
-                      Talk to us about {solution.title}
-                      <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                      </svg>
-                    </Link>
                   </div>
                 </div>
 
