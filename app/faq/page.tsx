@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { FAQContent } from "./faq-content";
+import Link from "next/link";
 
 const faqs = [
   {
