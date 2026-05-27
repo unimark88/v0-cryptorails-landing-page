@@ -10,6 +10,9 @@ export const metadata: Metadata = {
   title: 'Crypto Payment Gateway | USDT Payment Gateway | CryptoRails',
   description: 'CryptoRails is a scalable crypto payment gateway and wallet infrastructure platform for businesses. Accept USDT and multi-chain crypto payments, generate segregated wallets, and automatically consolidate funds into a secure treasury wallet.',
   generator: 'v0.app',
+  verification: {
+    google: 'nVgMW90grs5wAdqSFjhuc2eX1E6s4YCaOvNBzf4dSDI',
+  },
   keywords: [
     'crypto payment gateway',
     'USDT payment gateway',
