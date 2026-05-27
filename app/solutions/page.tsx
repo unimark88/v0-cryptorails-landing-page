@@ -354,16 +354,16 @@ export default function SolutionsPage() {
               <div className={cn("grid gap-12 lg:grid-cols-2 lg:gap-20 items-start", index % 2 === 1 && "lg:[&>*:first-child]:order-2")}>
                 {/* Content */}
                 <div>
-                  <div className="inline-flex items-center gap-2 rounded-full border border-cyan-500/20 bg-cyan-500/10 px-3 py-1 text-xs font-medium text-cyan-400">
+                  <div className="inline-flex items-center gap-2 rounded-full border border-cyan-500/20 bg-cyan-500/10 px-2.5 py-0.5 text-[10px] font-medium text-cyan-400">
                     {solution.tagline}
                   </div>
-                  <h2 className="mt-4 text-2xl font-bold tracking-tight">{solution.title}</h2>
-                  <p className="mt-1 text-base text-cyan-400">{solution.subtitle}</p>
+                  <h2 className="mt-3 text-xl font-bold tracking-tight">{solution.title}</h2>
+                  <p className="mt-0.5 text-sm text-cyan-400">{solution.subtitle}</p>
                   
                   {/* Content paragraphs with bold keywords */}
-                  <div className="mt-5 space-y-3">
+                  <div className="mt-4 space-y-2.5">
                     {solution.content.split('\n\n').map((paragraph, pIndex) => (
-                      <p key={pIndex} className="text-sm leading-6 text-slate-400">
+                      <p key={pIndex} className="text-xs leading-5 text-slate-400">
                         {renderContent(paragraph)}
                       </p>
                     ))}
