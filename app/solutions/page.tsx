@@ -314,16 +314,16 @@ export default function SolutionsPage() {
               <div className={cn("grid gap-6 lg:grid-cols-2 lg:gap-16 items-start", index % 2 === 1 && "lg:[&>*:first-child]:order-2")}>
                 {/* Content */}
                 <div>
-                  <div className="inline-flex items-center gap-2 rounded-full border border-cyan-500/20 bg-cyan-500/10 px-2.5 py-0.5 text-[10px] font-medium text-cyan-400">
+                  <div className="inline-flex items-center gap-2 rounded-full border border-cyan-500/20 bg-cyan-500/10 px-3 py-1 text-xs font-medium text-cyan-400">
                     {solution.tagline}
                   </div>
-                  <h2 className="mt-2 text-lg font-bold tracking-tight sm:mt-3 sm:text-xl">{solution.title}</h2>
-                  <p className="mt-0.5 text-xs text-cyan-400 sm:text-sm">{solution.subtitle}</p>
+                  <h2 className="mt-3 text-xl font-bold tracking-tight sm:mt-4 sm:text-2xl">{solution.title}</h2>
+                  <p className="mt-1 text-sm text-cyan-400 sm:text-base">{solution.subtitle}</p>
                   
                   {/* Content paragraphs with bold keywords */}
-                  <div className="mt-3 space-y-2 sm:mt-4 sm:space-y-2.5">
+                  <div className="mt-4 space-y-3 sm:mt-5 sm:space-y-3">
                     {solution.content.split('\n\n').map((paragraph, pIndex) => (
-                      <p key={pIndex} className="text-[11px] leading-[1.6] text-slate-400 sm:text-xs sm:leading-5">
+                      <p key={pIndex} className="text-sm leading-relaxed text-slate-400 sm:text-[15px] sm:leading-7">
                         {renderContent(paragraph)}
                       </p>
                     ))}
