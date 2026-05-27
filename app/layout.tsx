@@ -47,10 +47,10 @@ export const metadata: Metadata = {
     description: 'Accept USDT and multi-chain crypto payments with CryptoRails. Enterprise-grade crypto payment gateway with segregated wallets, automatic fund consolidation, and treasury management.',
     images: [
       {
-        url: '/logo.png',
+        url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'CryptoRails - Crypto Payment Gateway',
+        alt: 'CryptoRails - Crypto Payment Gateway & Wallet Infrastructure',
       },
     ],
   },
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'CryptoRails - Crypto Payment Gateway & Wallet Infrastructure',
     description: 'Accept USDT and multi-chain crypto payments with CryptoRails. Enterprise-grade payment infrastructure for businesses.',
-    images: ['/logo.png'],
+    images: ['/og-image.jpg'],
     creator: '@cryptorails',
   },
   robots: {
