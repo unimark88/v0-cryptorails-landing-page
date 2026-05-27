@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
-import { ThemeProvider } from '@/components/theme-provider'
 import './globals.css'
 
 const _geist = Geist({ subsets: ["latin"] });
@@ -11,9 +10,6 @@ export const metadata: Metadata = {
   title: 'Crypto Payment Gateway | USDT Payment Gateway | CryptoRails',
   description: 'CryptoRails is a scalable crypto payment gateway and wallet infrastructure platform for businesses. Accept USDT and multi-chain crypto payments, generate segregated wallets, and automatically consolidate funds into a secure treasury wallet.',
   generator: 'v0.app',
-  verification: {
-    google: 'nVgMW90grs5wAdqSFjhuc2eX1E6s4YCaOvNBzf4dSDI',
-  },
   keywords: [
     'crypto payment gateway',
     'USDT payment gateway',
@@ -47,10 +43,10 @@ export const metadata: Metadata = {
     description: 'Accept USDT and multi-chain crypto payments with CryptoRails. Enterprise-grade crypto payment gateway with segregated wallets, automatic fund consolidation, and treasury management.',
     images: [
       {
-        url: '/og-image.jpg',
+        url: '/logo.png',
         width: 1200,
         height: 630,
-        alt: 'CryptoRails - Crypto Payment Gateway & Wallet Infrastructure',
+        alt: 'CryptoRails - Crypto Payment Gateway',
       },
     ],
   },
@@ -58,7 +54,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'CryptoRails - Crypto Payment Gateway & Wallet Infrastructure',
     description: 'Accept USDT and multi-chain crypto payments with CryptoRails. Enterprise-grade payment infrastructure for businesses.',
-    images: ['/og-image.jpg'],
+    images: ['/logo.png'],
     creator: '@cryptorails',
   },
   robots: {
@@ -85,16 +81,9 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className="bg-[#050816]">
       <body className="font-sans antialiased">
-        <ThemeProvider
-          attribute="class"
-          defaultTheme="dark"
-          enableSystem={false}
-          storageKey="cryptorails-theme"
-        >
-          {children}
-        </ThemeProvider>
+        {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>

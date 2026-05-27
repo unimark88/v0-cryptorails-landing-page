@@ -1,8 +1,7 @@
 "use client";
 
-import React, { useMemo } from "react";
+import React, { useMemo, useState } from "react";
 import Link from "next/link";
-import { useTheme } from "next-themes";
 
 const featureCards = [
   {
@@ -318,12 +317,10 @@ function Icon({ name, className = "h-4 w-4", useGradient = true }: { name: strin
   return <>{icons[name] || icons.wallet}</>;
 }
 
-function ThemeToggle() {
-  const { theme, setTheme } = useTheme();
-  const isDark = theme === 'dark';
+function ThemeToggle({ isDark, setIsDark }: { isDark: boolean; setIsDark: (v: boolean) => void }) {
   return (
     <button
-      onClick={() => setTheme(isDark ? 'light' : 'dark')}
+      onClick={() => setIsDark(!isDark)}
       className={cn(
         "flex h-9 w-9 cursor-pointer items-center justify-center rounded-md border transition-all duration-300",
         isDark 
@@ -424,7 +421,7 @@ function MobileMenuButton({ isDark = true }: { isDark?: boolean }) {
   );
 }
 
-function MobileMenu({ isDark }: { isDark: boolean }) {
+function MobileMenu({ isDark, setIsDark }: { isDark: boolean; setIsDark: (v: boolean) => void }) {
   return (
     <div
       id="mobile-menu"
@@ -437,7 +434,7 @@ function MobileMenu({ isDark }: { isDark: boolean }) {
         <div className={cn("flex items-center justify-between border-b px-6 py-3", isDark ? "border-white/5" : "border-slate-300/30")}>
           <CryptoRailsLogo isDark={isDark} />
           <div className="flex items-center gap-2">
-            <ThemeToggle />
+            <ThemeToggle isDark={isDark} setIsDark={setIsDark} />
             <button
               className={cn(
                 "flex h-9 w-9 cursor-pointer items-center justify-center rounded-md border transition",
@@ -778,8 +775,7 @@ export default function CryptoRailsLandingPage() {
     []
   );
 
-  const { theme } = useTheme();
-  const isDark = theme === 'dark';
+  const [isDark, setIsDark] = useState(true);
 
   return (
     <main className={cn(
@@ -801,7 +797,7 @@ export default function CryptoRailsLandingPage() {
         <div className="pointer-events-none fixed inset-0 -z-10 bg-[linear-gradient(180deg,#e8ebf0_0%,#eef0f4_50%,#e8ebf0_100%)] bg-[radial-gradient(circle_at_top_left,rgba(37,99,235,0.04),transparent_35%),radial-gradient(circle_at_top_right,rgba(34,211,238,0.03),transparent_30%)]" />
       )}
 
-      <MobileMenu isDark={isDark} />
+      <MobileMenu isDark={isDark} setIsDark={setIsDark} />
       
       <header className={cn(
         "sticky top-0 z-50 border-b backdrop-blur-xl transition-colors duration-300",
@@ -819,7 +815,7 @@ export default function CryptoRailsLandingPage() {
           </nav>
 
           <div className="flex items-center gap-3">
-            <ThemeToggle />
+            <ThemeToggle isDark={isDark} setIsDark={setIsDark} />
             <button className={cn("hidden cursor-pointer text-sm font-medium transition sm:inline-flex", isDark ? "text-slate-300 hover:text-white" : "text-slate-600 hover:text-slate-800")}>
               Log in
             </button>
