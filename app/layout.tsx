@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
+import { ThemeProvider } from '@/components/theme-provider'
 import './globals.css'
 
 const _geist = Geist({ subsets: ["latin"] });
@@ -10,6 +11,9 @@ export const metadata: Metadata = {
   title: 'Crypto Payment Gateway | USDT Payment Gateway | CryptoRails',
   description: 'CryptoRails is a scalable crypto payment gateway and wallet infrastructure platform for businesses. Accept USDT and multi-chain crypto payments, generate segregated wallets, and automatically consolidate funds into a secure treasury wallet.',
   generator: 'v0.app',
+  verification: {
+    google: 'nVgMW90grs5wAdqSFjhuc2eX1E6s4YCaOvNBzf4dSDI',
+  },
   keywords: [
     'crypto payment gateway',
     'USDT payment gateway',
@@ -81,9 +85,16 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className="bg-[#050816]">
+    <html lang="en" suppressHydrationWarning>
       <body className="font-sans antialiased">
-        {children}
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="dark"
+          enableSystem={false}
+          storageKey="cryptorails-theme"
+        >
+          {children}
+        </ThemeProvider>
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
