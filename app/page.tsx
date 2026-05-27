@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
+import Link from "next/link";
 
 const featureCards = [
   {
@@ -390,11 +391,11 @@ function Button({
 }
 
 const mobileMenuLinks = [
-  { label: "Product", href: "#product" },
-  { label: "How it works", href: "#how-it-works" },
-  { label: "Solutions", href: "#solutions" },
-  { label: "Developers", href: "#developers" },
-  { label: "FAQ", href: "#faq" },
+  { label: "Product", href: "/product" },
+  { label: "How it works", href: "/how-it-works" },
+  { label: "Solutions", href: "/solutions" },
+  { label: "Developers", href: "/developers" },
+  { label: "FAQ", href: "/faq" },
 ];
 
 function MobileMenuButton({ isDark = true }: { isDark?: boolean }) {
@@ -806,11 +807,11 @@ export default function CryptoRailsLandingPage() {
           <CryptoRailsLogo isDark={isDark} />
 
           <nav className="hidden items-center gap-6 lg:flex">
-            <a href="#product" className={cn("cursor-pointer text-sm font-medium transition", isDark ? "text-slate-300 hover:text-white" : "text-slate-600 hover:text-slate-800")}>Product</a>
-            <a href="#how-it-works" className={cn("cursor-pointer text-sm font-medium transition", isDark ? "text-slate-300 hover:text-white" : "text-slate-600 hover:text-slate-800")}>How it works</a>
-            <a href="#solutions" className={cn("cursor-pointer text-sm font-medium transition", isDark ? "text-slate-300 hover:text-white" : "text-slate-600 hover:text-slate-800")}>Solutions</a>
-            <a href="#developers" className={cn("cursor-pointer text-sm font-medium transition", isDark ? "text-slate-300 hover:text-white" : "text-slate-600 hover:text-slate-800")}>Developers</a>
-            <a href="#faq" className={cn("cursor-pointer text-sm font-medium transition", isDark ? "text-slate-300 hover:text-white" : "text-slate-600 hover:text-slate-800")}>FAQ</a>
+            <Link href="/product" className={cn("cursor-pointer text-sm font-medium transition", isDark ? "text-slate-300 hover:text-white" : "text-slate-600 hover:text-slate-800")}>Product</Link>
+            <Link href="/how-it-works" className={cn("cursor-pointer text-sm font-medium transition", isDark ? "text-slate-300 hover:text-white" : "text-slate-600 hover:text-slate-800")}>How it works</Link>
+            <Link href="/solutions" className={cn("cursor-pointer text-sm font-medium transition", isDark ? "text-slate-300 hover:text-white" : "text-slate-600 hover:text-slate-800")}>Solutions</Link>
+            <Link href="/developers" className={cn("cursor-pointer text-sm font-medium transition", isDark ? "text-slate-300 hover:text-white" : "text-slate-600 hover:text-slate-800")}>Developers</Link>
+            <Link href="/faq" className={cn("cursor-pointer text-sm font-medium transition", isDark ? "text-slate-300 hover:text-white" : "text-slate-600 hover:text-slate-800")}>FAQ</Link>
           </nav>
 
           <div className="flex items-center gap-3">
@@ -1134,38 +1135,38 @@ export default function CryptoRailsLandingPage() {
                 title="Product"
                 isDark={isDark}
                 items={[
-                  { label: "Segregated Wallets", href: "#product" },
-                  { label: "Fund Consolidation", href: "#product" },
-                  { label: "Treasury Management", href: "#product" },
-                  { label: "Real-time Monitoring", href: "#product" },
+                  { label: "Segregated Wallets", href: "/product" },
+                  { label: "Fund Consolidation", href: "/product" },
+                  { label: "Treasury Management", href: "/product" },
+                  { label: "Real-time Monitoring", href: "/product" },
                 ]}
               />
               <FooterColumn
                 title="Developers"
                 isDark={isDark}
                 items={[
-                  { label: "Documentation", href: "#developers" },
-                  { label: "API Reference", href: "#developers" },
-                  { label: "Webhooks Guide", href: "#developers" },
-                  { label: "SDK Libraries", href: "#developers" },
+                  { label: "Documentation", href: "/developers" },
+                  { label: "API Reference", href: "/developers#api-reference" },
+                  { label: "Webhooks Guide", href: "/developers#webhooks" },
+                  { label: "SDK Libraries", href: "/developers#sdk-libraries" },
                 ]}
               />
               <FooterColumn
                 title="Solutions"
                 isDark={isDark}
                 items={[
-                  { label: "Payment Processors", href: "#solutions" },
-                  { label: "OTC Desks", href: "#solutions" },
-                  { label: "Crypto Exchanges", href: "#solutions" },
-                  { label: "Gaming Platforms", href: "#solutions" },
+                  { label: "Payment Processors", href: "/solutions#payment-processors" },
+                  { label: "OTC Desks", href: "/solutions#otc-desks" },
+                  { label: "Crypto Exchanges", href: "/solutions#trading-platforms" },
+                  { label: "Gaming Platforms", href: "/solutions#gaming" },
                 ]}
               />
               <FooterColumn
                 title="Resources"
                 isDark={isDark}
                 items={[
-                  { label: "How it Works", href: "#how-it-works" },
-                  { label: "FAQ", href: "#faq" },
+                  { label: "How it Works", href: "/how-it-works" },
+                  { label: "FAQ", href: "/faq" },
                   { label: "Blog", href: "#" },
                   { label: "System Status", href: "#" },
                 ]}
