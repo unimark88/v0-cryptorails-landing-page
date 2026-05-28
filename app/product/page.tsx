@@ -274,10 +274,6 @@ export default function ProductPage() {
           <div className="absolute -bottom-40 left-0 h-[400px] w-[400px] rounded-full bg-gradient-to-br from-cyan-500/10 to-blue-500/10 blur-3xl" />
         </div>
         <div className="relative text-center">
-          <div className="mx-auto mb-6 inline-flex items-center gap-2 rounded-full border border-blue-500/20 bg-blue-500/10 px-4 py-2">
-            <span className="h-2 w-2 rounded-full bg-cyan-400 animate-pulse" />
-            <span className="text-sm font-medium text-cyan-300">Built for scale, designed for simplicity</span>
-          </div>
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
             Next-Gen Crypto Rails for
             <span className="mt-2 block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">Enterprise Finance</span>

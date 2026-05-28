@@ -243,9 +243,6 @@ export default function HowItWorksPage() {
           <div className="absolute top-0 left-1/2 -translate-x-1/2 h-[600px] w-[600px] rounded-full bg-gradient-to-br from-blue-500/10 to-cyan-500/5 blur-3xl" />
         </div>
         <div className="relative text-center">
-          <div className="mx-auto mb-6 inline-flex items-center gap-2 rounded-full border border-cyan-500/20 bg-cyan-500/10 px-4 py-2">
-            <span className="text-sm font-medium text-cyan-300">Simple 4-step process</span>
-          </div>
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
             How Our Crypto Payment Rails
             <span className="mt-2 block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">Automate Global Settlement</span>
