@@ -18,50 +18,14 @@ const faqs = [
         question: "Do I need blockchain expertise to use CryptoRails?",
         answer: "No. CryptoRails abstracts away the complexity of blockchain infrastructure. You work with simple API calls - we handle the nodes, wallets, transaction monitoring, and consolidation behind the scenes. If you can make HTTP requests, you can use CryptoRails."
       },
+      {
+        question: "Which cryptocurrencies and networks are supported?",
+        answer: "CryptoRails supports USDT, USDC, BTC, ETH, BNB, MATIC, TRX, and many other cryptocurrencies across 50+ blockchain networks including Ethereum, Tron, BSC, Polygon, Arbitrum, Optimism, and Avalanche. USDT is our most popular currency due to its price stability."
+      },
     ]
   },
   {
     category: "How secure is a non-custodial crypto payment infrastructure?",
-    icon: "💰",
-    questions: [
-      {
-        question: "Which cryptocurrencies can I accept?",
-        answer: "CryptoRails supports USDT, USDC, BTC, ETH, BNB, MATIC, TRX, and many other cryptocurrencies across 50+ blockchain networks including Ethereum, Tron, BSC, Polygon, Arbitrum, Optimism, and Avalanche. USDT is our most popular currency due to its price stability."
-      },
-      {
-        question: "How fast will I know when a payment arrives?",
-        answer: "Payment detection is near-instant. The moment a transaction appears on the blockchain, we detect it and can notify you via webhook. Final confirmation times vary by network - Ethereum takes about 3 minutes, Tron about 1 minute, and BSC about 45 seconds."
-      },
-      {
-        question: "What happens if a customer sends the wrong amount?",
-        answer: "CryptoRails tracks exactly what was sent to each wallet address. You'll see the actual amount received and can handle discrepancies according to your business rules - whether that's accepting partial payments, requesting the remainder, or issuing refunds."
-      },
-      {
-        question: "Can I accept payments from any country?",
-        answer: "Yes. Cryptocurrency payments are borderless by nature. Your customers only need a crypto wallet - no bank account required. This makes CryptoRails ideal for businesses with global customer bases, especially in regions with limited banking infrastructure."
-      },
-    ]
-  },
-  {
-    category: "How do CryptoRails fees compare to traditional merchant gateways?",
-    icon: "⚙️",
-    questions: [
-      {
-        question: "What are segregated wallets and why do they matter?",
-        answer: "Segregated wallets mean each customer, invoice, or transaction gets its own unique deposit address. This eliminates the confusion of shared wallets and makes reconciliation automatic. You always know exactly who paid what, without manual tracking or spreadsheets."
-      },
-      {
-        question: "How does automatic fund consolidation work?",
-        answer: "You set rules (like 'sweep when balance exceeds $100' or 'consolidate daily'), and CryptoRails automatically moves funds from individual wallets to your central treasury. Our system optimizes for gas fees by batching transactions when possible."
-      },
-      {
-        question: "What are webhooks and why should I use them?",
-        answer: "Webhooks are real-time notifications we send to your server when events happen - like when a payment is received or confirmed. Instead of constantly checking for payments, you just wait for us to tell you. This is faster, more reliable, and uses fewer resources."
-      },
-    ]
-  },
-  {
-    category: "Can these crypto rails integrate with corporate accounting software?",
     icon: "🔒",
     questions: [
       {
@@ -73,34 +37,56 @@ const faqs = [
         answer: "Yes, but with bank-grade security. Private keys are encrypted at rest using industry-standard encryption, stored in secure enclaves, and never exposed through our API. For enterprises requiring custody of their own keys, we offer dedicated infrastructure options."
       },
       {
-        question: "How do you help with regulatory compliance?",
-        answer: "CryptoRails provides comprehensive audit trails for all transactions, exportable reports for regulators and auditors, and segregated accounting that supports AML/KYC requirements. However, regulatory compliance ultimately depends on your jurisdiction and how you use the platform."
-      },
-      {
         question: "What happens if CryptoRails goes down?",
         answer: "Our infrastructure is designed for 99.99% uptime with redundancy across multiple providers. Even if our API is temporarily unavailable, funds in wallets remain safe on-chain. Once we're back, transaction history syncs automatically. We also provide a status page for real-time updates."
+      },
+      {
+        question: "Can I accept payments from any country?",
+        answer: "Yes. Cryptocurrency payments are borderless by nature. Your customers only need a crypto wallet - no bank account required. This makes CryptoRails ideal for businesses with global customer bases, especially in regions with limited banking infrastructure."
       },
     ]
   },
   {
-    category: "Pricing & Getting Started",
-    icon: "📋",
+    category: "How do CryptoRails fees compare to traditional merchant gateways?",
+    icon: "💰",
     questions: [
       {
         question: "How much does CryptoRails cost?",
-        answer: "Pricing is based on transaction volume and features needed. We offer competitive rates with no hidden fees. Contact our sales team for a customized quote - we're transparent about costs and happy to work within your budget."
+        answer: "Pricing is based on transaction volume and features needed. We offer competitive rates with no hidden fees - typically lower than traditional payment processors. Contact our sales team for a customized quote based on your expected volume."
+      },
+      {
+        question: "How does automatic fund consolidation work?",
+        answer: "You set rules (like 'sweep when balance exceeds $100' or 'consolidate daily'), and CryptoRails automatically moves funds from individual wallets to your central treasury. Our system optimizes for gas fees by batching transactions when possible, reducing your costs."
+      },
+      {
+        question: "Are there any hidden transaction fees?",
+        answer: "No hidden fees. You pay our platform fee plus network gas fees (which vary by blockchain). We're transparent about all costs upfront. Our consolidation batching helps minimize gas fees, and we provide detailed breakdowns of all charges."
       },
       {
         question: "Is there a free trial or sandbox?",
         answer: "Yes! We provide a full-featured sandbox environment using testnet networks. You can test your entire integration without real funds. All API endpoints and features available in production are also available in the sandbox."
       },
+    ]
+  },
+  {
+    category: "Can these crypto rails integrate with corporate accounting software?",
+    icon: "⚙️",
+    questions: [
       {
-        question: "What support do you offer?",
-        answer: "We offer email support for all customers, dedicated account management for enterprise clients, and 24/7 technical support for critical issues. Our documentation covers most integration questions, and our team is always available for complex requirements."
+        question: "What are segregated wallets and why do they matter?",
+        answer: "Segregated wallets mean each customer, invoice, or transaction gets its own unique deposit address. This eliminates the confusion of shared wallets and makes reconciliation automatic. You always know exactly who paid what, without manual tracking or spreadsheets."
       },
       {
-        question: "How do I get started?",
-        answer: "Contact our sales team to discuss your needs and get API keys. We'll set you up with sandbox access immediately so you can start testing. Most teams complete their integration within a week and go live shortly after."
+        question: "What are webhooks and how do they help with integration?",
+        answer: "Webhooks are real-time notifications we send to your server when events happen - like when a payment is received or confirmed. They enable seamless integration with your ERP, accounting software, or internal systems without constant polling."
+      },
+      {
+        question: "How do you help with regulatory compliance and audits?",
+        answer: "CryptoRails provides comprehensive audit trails for all transactions, exportable reports for regulators and auditors, and segregated accounting that supports AML/KYC requirements. Reports can be formatted for common accounting software."
+      },
+      {
+        question: "What support do you offer for enterprise integrations?",
+        answer: "We offer dedicated account management for enterprise clients, custom webhook configurations, API rate limits tailored to your needs, and 24/7 technical support. Our team can assist with integrating CryptoRails into your existing financial workflows."
       },
     ]
   },
