@@ -146,7 +146,7 @@ const solutions = [
   {
     id: "payment-processors",
     icon: PaymentProcessorIcon,
-    title: "Payment Processors",
+    title: "Cross-Border B2B Invoicing & SWIFT Alternatives",
     subtitle: "Build Your Crypto Payment Empire",
     tagline: "For businesses offering crypto payments to merchants",
     content: `CryptoRails gives you enterprise-grade crypto payment rails so you can focus on growing your merchant base instead of building blockchain infrastructure from scratch.
@@ -161,7 +161,7 @@ With our platform, you can **launch in weeks, not months** and **scale to millio
   {
     id: "otc-desks",
     icon: OTCIcon,
-    title: "OTC Desks",
+    title: "Automated Mass Payouts & Global Marketplace Payroll",
     subtitle: "Institutional-Grade Client Management",
     tagline: "For desks handling high-value transactions",
     content: `Your institutional clients expect professional-grade infrastructure with complete transparency. CryptoRails provides the wallet management and audit trails that sophisticated investors and regulators demand.
@@ -176,7 +176,7 @@ Get **dedicated wallets per client** with complete fund segregation, **complianc
   {
     id: "trading-platforms",
     icon: ExchangeIcon,
-    title: "Trading Platforms & Exchanges",
+    title: "Programmatic Infrastructure for Web3 Protocols & AI Agents",
     subtitle: "Seamless User Deposit Experience",
     tagline: "For platforms needing wallet-per-user infrastructure",
     content: `Your users expect instant deposits and a smooth experience. CryptoRails handles wallet generation and deposit tracking so you can focus on building great trading features.
@@ -288,12 +288,9 @@ export default function SolutionsPage() {
           <div className="absolute -bottom-40 right-1/4 h-[250px] w-[250px] rounded-full bg-gradient-to-br from-cyan-500/10 to-transparent blur-3xl sm:h-[400px] sm:w-[400px]" />
         </div>
         <div className="relative text-center">
-          <div className="mx-auto mb-4 inline-flex items-center gap-2 rounded-full border border-blue-500/20 bg-blue-500/10 px-3 py-1.5 sm:mb-6 sm:px-4 sm:py-2">
-            <span className="text-xs font-medium text-cyan-300 sm:text-sm">Industry-specific solutions</span>
-          </div>
           <h1 className="text-2xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
-            Crypto Payments Built for
-            <span className="mt-1 block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent sm:mt-2">Your Industry</span>
+            Enterprise Solutions Powered by
+            <span className="mt-1 block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent sm:mt-2">Crypto Rails</span>
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-6 text-slate-400 sm:mt-6 sm:text-base sm:leading-7">
             Every business is different. That is why CryptoRails is designed to adapt to your specific needs, whether you are running an exchange, marketplace, or fintech startup.

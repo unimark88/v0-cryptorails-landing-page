@@ -274,13 +274,9 @@ export default function ProductPage() {
           <div className="absolute -bottom-40 left-0 h-[400px] w-[400px] rounded-full bg-gradient-to-br from-cyan-500/10 to-blue-500/10 blur-3xl" />
         </div>
         <div className="relative text-center">
-          <div className="mx-auto mb-6 inline-flex items-center gap-2 rounded-full border border-blue-500/20 bg-blue-500/10 px-4 py-2">
-            <span className="h-2 w-2 rounded-full bg-cyan-400 animate-pulse" />
-            <span className="text-sm font-medium text-cyan-300">Built for scale, designed for simplicity</span>
-          </div>
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
-            Stop Wrestling with
-            <span className="mt-2 block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">Crypto Payment Complexity</span>
+            Next-Gen Crypto Rails for
+            <span className="mt-2 block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">Enterprise Finance</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-400">
             CryptoRails handles the hard parts of crypto payments so you can focus on what matters: growing your business. From wallet generation to fund consolidation, we have got you covered.
@@ -317,7 +313,7 @@ export default function ProductPage() {
       {/* Features Grid */}
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
         <div className="text-center">
-          <h2 className="text-3xl font-bold tracking-tight">Everything You Need to Accept Crypto</h2>
+          <h2 className="text-3xl font-bold tracking-tight">Non-Custodial Crypto Payment Rails</h2>
           <p className="mx-auto mt-4 max-w-2xl text-slate-400">
             Purpose-built features that solve real problems for businesses accepting cryptocurrency payments
           </p>
@@ -352,7 +348,7 @@ export default function ProductPage() {
         <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-20">
             <div>
-              <h2 className="text-3xl font-bold tracking-tight">From Chaos to Clarity</h2>
+              <h2 className="text-3xl font-bold tracking-tight">Multi-Chain Stablecoin Settlement Infrastructure</h2>
               <p className="mt-4 text-lg text-slate-400">
                 Managing crypto payments used to mean juggling spreadsheets, manual reconciliation, and sleepless nights worrying about missed transactions.
               </p>
@@ -406,7 +402,7 @@ export default function ProductPage() {
         <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-blue-600/20 to-cyan-600/20 p-12 text-center">
           <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxjaXJjbGUgY3g9IjIwIiBjeT0iMjAiIHI9IjEiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4xKSIvPjwvZz48L3N2Zz4=')] opacity-50" />
           <div className="relative">
-            <h2 className="text-3xl font-bold">Ready to Simplify Your Crypto Payments?</h2>
+            <h2 className="text-3xl font-bold">Automated Treasury & Revenue Flow Routing</h2>
             <p className="mx-auto mt-4 max-w-xl text-slate-400">
               Join businesses that have already transformed their crypto payment operations with CryptoRails.
             </p>

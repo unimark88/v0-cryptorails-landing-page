@@ -111,7 +111,7 @@ const steps = [
   {
     number: "01",
     icon: WalletGenerateIcon,
-    title: "Generate Unique Wallets",
+    title: "Programmable API Payment Initiation",
     subtitle: "One click, infinite wallets",
     description: "Create a dedicated wallet address for each customer, invoice, or transaction. No more shared wallets causing confusion.",
     userBenefit: "Your customers get a clean, dedicated payment experience. You get perfect transaction attribution.",
@@ -131,7 +131,7 @@ const wallet = await cryptorails.wallets.create({
   {
     number: "02",
     icon: ReceivePaymentIcon,
-    title: "Receive Crypto Payments",
+    title: "Real-Time Multi-Chain Liquidity Routing",
     subtitle: "Accept any crypto, any network",
     description: "Your customers pay using their preferred cryptocurrency. We detect it instantly and notify you in real-time.",
     userBenefit: "Never turn away a customer because you don't support their chain. Accept USDT, BTC, ETH, and more.",
@@ -154,7 +154,7 @@ const wallet = await cryptorails.wallets.create({
   {
     number: "03",
     icon: MonitorVerifyIcon,
-    title: "Monitor & Verify",
+    title: "Direct Wallet Settlement With Zero Custodial Risk",
     subtitle: "Real-time visibility into every transaction",
     description: "Watch payments arrive in real-time. Get instant notifications. Know exactly what's happening across all your wallets.",
     userBenefit: "No more refreshing block explorers. Get push notifications the moment funds arrive.",
@@ -175,7 +175,7 @@ cryptorails.on("payment.confirmed", (event) => {
   {
     number: "04",
     icon: ConsolidateFundsIcon,
-    title: "Consolidate to Treasury",
+    title: "Automated Webhook Syncing to Enterprise ERPs",
     subtitle: "Your funds, automatically organized",
     description: "Set your rules, and watch funds automatically flow from scattered wallets into your central treasury.",
     userBenefit: "Wake up to consolidated funds. No manual sweeping. No missed transactions. Just clean treasury management.",
@@ -243,12 +243,9 @@ export default function HowItWorksPage() {
           <div className="absolute top-0 left-1/2 -translate-x-1/2 h-[600px] w-[600px] rounded-full bg-gradient-to-br from-blue-500/10 to-cyan-500/5 blur-3xl" />
         </div>
         <div className="relative text-center">
-          <div className="mx-auto mb-6 inline-flex items-center gap-2 rounded-full border border-cyan-500/20 bg-cyan-500/10 px-4 py-2">
-            <span className="text-sm font-medium text-cyan-300">Simple 4-step process</span>
-          </div>
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
-            From Zero to Accepting Crypto
-            <span className="mt-2 block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">In One Afternoon</span>
+            How Our Crypto Payment Rails
+            <span className="mt-2 block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">Automate Global Settlement</span>
           </h1>
           <div className="mx-auto mt-8 max-w-4xl">
             <div className="space-y-4 text-xs leading-6 text-slate-400 sm:text-sm sm:leading-7">

@@ -423,8 +423,8 @@ export default function DevelopersPage() {
             <span className="text-sm font-medium text-green-300">API Status: Operational</span>
           </div>
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
-            Build With
-            <span className="mt-2 block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">Confidence</span>
+            Integrating Developer-First
+            <span className="mt-2 block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">Crypto Payment Rails</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-400">
             Everything you need to integrate crypto payments. Clear documentation, working code examples, and APIs designed by developers, for developers.
@@ -469,7 +469,7 @@ export default function DevelopersPage() {
               <ApiIcon className="h-6 w-6" />
             </div>
             <div>
-              <h2 className="text-3xl font-bold tracking-tight">REST API Reference</h2>
+              <h2 className="text-3xl font-bold tracking-tight">B2B Stablecoin Settlement API & SDKs</h2>
               <p className="text-slate-400">Everything you can do with CryptoRails, in one place</p>
             </div>
           </div>
@@ -523,7 +523,7 @@ export default function DevelopersPage() {
               <SdkIcon className="h-6 w-6" />
             </div>
             <div>
-              <h2 className="text-3xl font-bold tracking-tight">SDK Libraries</h2>
+              <h2 className="text-3xl font-bold tracking-tight">Webhook Trigger Logic & Automation Workflows</h2>
               <p className="text-slate-400">Native libraries that feel right at home in your stack</p>
             </div>
           </div>
@@ -557,7 +557,7 @@ export default function DevelopersPage() {
               <WebhookIcon className="h-6 w-6" />
             </div>
             <div>
-              <h2 className="text-3xl font-bold tracking-tight">Webhooks</h2>
+              <h2 className="text-3xl font-bold tracking-tight">Programmatic Token Tracking & Circulating Supply APIs</h2>
               <p className="text-slate-400">Get notified the instant something happens</p>
             </div>
           </div>
