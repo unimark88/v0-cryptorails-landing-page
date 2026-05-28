@@ -7,20 +7,24 @@ const faqs = [
     icon: "🚀",
     questions: [
       {
+        question: "What are crypto payment rails?",
+        answer: "Crypto payment rails are the underlying infrastructure that enables businesses to send, receive, and process cryptocurrency payments. Like traditional payment rails (Visa, SWIFT, ACH), crypto rails handle the movement of funds - but using blockchain networks instead of banks. They include wallet generation, transaction routing, confirmation tracking, and settlement systems."
+      },
+      {
+        question: "How do crypto payment rails differ from traditional payment processors?",
+        answer: "Unlike traditional processors that rely on banks and card networks, crypto rails operate on decentralized blockchains. This means faster settlement (minutes vs days), lower fees (no interchange fees), borderless transactions (no currency conversion), and 24/7 availability. Businesses also maintain more control over funds without intermediary hold periods."
+      },
+      {
         question: "What is CryptoRails and who is it for?",
         answer: "CryptoRails is a crypto payment infrastructure platform that helps businesses accept cryptocurrency payments at scale. We handle wallet generation, transaction monitoring, and fund consolidation so you can focus on your core business. Our platform is used by payment processors, exchanges, marketplaces, gaming platforms, and fintech companies."
       },
       {
-        question: "How quickly can I start accepting crypto payments?",
-        answer: "Most businesses integrate CryptoRails in less than a day. Our REST API and SDK libraries are designed to be developer-friendly, with copy-paste code examples and comprehensive documentation. You can test in our sandbox environment immediately and go live once you're ready."
-      },
-      {
-        question: "Do I need blockchain expertise to use CryptoRails?",
-        answer: "No. CryptoRails abstracts away the complexity of blockchain infrastructure. You work with simple API calls - we handle the nodes, wallets, transaction monitoring, and consolidation behind the scenes. If you can make HTTP requests, you can use CryptoRails."
-      },
-      {
         question: "Which cryptocurrencies and networks are supported?",
         answer: "CryptoRails supports USDT, USDC, BTC, ETH, BNB, MATIC, TRX, and many other cryptocurrencies across 50+ blockchain networks including Ethereum, Tron, BSC, Polygon, Arbitrum, Optimism, and Avalanche. USDT is our most popular currency due to its price stability."
+      },
+      {
+        question: "What is stablecoin settlement and why do businesses use it?",
+        answer: "Stablecoin settlement uses cryptocurrencies pegged to fiat currencies (like USDT or USDC pegged to USD) to settle transactions. Businesses prefer stablecoins because they eliminate crypto price volatility while retaining benefits like instant settlement, low fees, and global accessibility. It's ideal for B2B payments, payroll, and cross-border transactions."
       },
     ]
   },
@@ -29,12 +33,16 @@ const faqs = [
     icon: "🔒",
     questions: [
       {
+        question: "What is non-custodial crypto payment infrastructure?",
+        answer: "Non-custodial infrastructure means you retain control of your private keys and funds rather than trusting a third party to hold them. CryptoRails provides the tools and APIs to manage payments while your business maintains ownership. This reduces counterparty risk - even if our service is interrupted, your funds remain accessible on-chain."
+      },
+      {
         question: "How secure is my money with CryptoRails?",
         answer: "We implement enterprise-grade security: encrypted key storage, multi-signature wallet support, hardware security modules (HSM), comprehensive audit logging, and 24/7 monitoring. Large balances can be protected with multi-sig requirements, meaning multiple approvals are needed for withdrawals."
       },
       {
-        question: "What happens if CryptoRails goes down?",
-        answer: "Our infrastructure is designed for 99.99% uptime with redundancy across multiple providers. Even if our API is temporarily unavailable, funds in wallets remain safe on-chain. Once we're back, transaction history syncs automatically. We also provide a status page for real-time updates."
+        question: "Is crypto payment infrastructure safe for enterprise use?",
+        answer: "Yes. Modern crypto infrastructure like CryptoRails meets enterprise security standards including SOC 2 compliance, encrypted communications, role-based access controls, and comprehensive audit trails. Many Fortune 500 companies and financial institutions now use crypto rails for treasury management and B2B payments."
       },
       {
         question: "Can I accept payments from any country?",
@@ -47,20 +55,20 @@ const faqs = [
     icon: "💰",
     questions: [
       {
+        question: "What are crypto payment processing fees?",
+        answer: "Crypto payment fees typically include: platform fees (charged by the payment provider), network/gas fees (paid to blockchain validators), and optionally conversion fees (if exchanging to fiat). Total fees are usually 0.5-2% - significantly lower than credit card processing fees of 2.5-3.5% plus interchange."
+      },
+      {
         question: "How much does CryptoRails cost?",
         answer: "Pricing is based on transaction volume and features needed. We offer competitive rates with no hidden fees - typically lower than traditional payment processors. Contact our sales team for a customized quote based on your expected volume."
       },
       {
+        question: "Are crypto payments cheaper than credit cards for businesses?",
+        answer: "Generally yes. Credit cards charge 2.5-3.5% plus per-transaction fees, with additional costs for chargebacks and international transactions. Crypto payments typically cost 0.5-2% total with no chargebacks and no extra fees for cross-border transactions. High-volume businesses can save significantly."
+      },
+      {
         question: "How does automatic fund consolidation work?",
         answer: "You set rules (like 'sweep when balance exceeds $100' or 'consolidate daily'), and CryptoRails automatically moves funds from individual wallets to your central treasury. Our system optimizes for gas fees by batching transactions when possible, reducing your costs."
-      },
-      {
-        question: "Are there any hidden transaction fees?",
-        answer: "No hidden fees. You pay our platform fee plus network gas fees (which vary by blockchain). We're transparent about all costs upfront. Our consolidation batching helps minimize gas fees, and we provide detailed breakdowns of all charges."
-      },
-      {
-        question: "Is there a free trial or sandbox?",
-        answer: "Yes! We provide a full-featured sandbox environment using testnet networks. You can test your entire integration without real funds. All API endpoints and features available in production are also available in the sandbox."
       },
     ]
   },
@@ -69,20 +77,20 @@ const faqs = [
     icon: "⚙️",
     questions: [
       {
-        question: "What are segregated wallets and why do they matter?",
-        answer: "Segregated wallets mean each customer, invoice, or transaction gets its own unique deposit address. This eliminates the confusion of shared wallets and makes reconciliation automatic. You always know exactly who paid what, without manual tracking or spreadsheets."
+        question: "How do crypto rails integrate with ERP and accounting systems?",
+        answer: "CryptoRails provides REST APIs and webhooks that connect to any ERP or accounting system. When payments are received, webhooks automatically notify your systems with transaction details. We support integration with QuickBooks, NetSuite, SAP, and custom systems. All transactions include metadata for easy reconciliation."
       },
       {
-        question: "What are webhooks and how do they help with integration?",
-        answer: "Webhooks are real-time notifications we send to your server when events happen - like when a payment is received or confirmed. They enable seamless integration with your ERP, accounting software, or internal systems without constant polling."
+        question: "What are segregated wallets and why do they matter?",
+        answer: "Segregated wallets mean each customer, invoice, or transaction gets its own unique deposit address. This eliminates the confusion of shared wallets and makes reconciliation automatic. You always know exactly who paid what, without manual tracking or spreadsheets."
       },
       {
         question: "How do you help with regulatory compliance and audits?",
         answer: "CryptoRails provides comprehensive audit trails for all transactions, exportable reports for regulators and auditors, and segregated accounting that supports AML/KYC requirements. Reports can be formatted for common accounting software."
       },
       {
-        question: "What support do you offer for enterprise integrations?",
-        answer: "We offer dedicated account management for enterprise clients, custom webhook configurations, API rate limits tailored to your needs, and 24/7 technical support. Our team can assist with integrating CryptoRails into your existing financial workflows."
+        question: "Can crypto payment rails replace SWIFT for B2B payments?",
+        answer: "For many use cases, yes. Crypto rails offer faster settlement (minutes vs 1-5 days), lower fees (no correspondent bank charges), 24/7 availability, and transparent tracking. Many businesses now use stablecoin rails for supplier payments, contractor payroll, and intercompany transfers as a SWIFT alternative."
       },
     ]
   },
