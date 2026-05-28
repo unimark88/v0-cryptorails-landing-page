@@ -418,10 +418,6 @@ export default function DevelopersPage() {
           <div className="absolute top-0 right-0 h-[500px] w-[500px] rounded-full bg-gradient-to-br from-blue-500/5 to-cyan-500/10 blur-3xl" />
         </div>
         <div className="relative text-center">
-          <div className="mx-auto mb-6 inline-flex items-center gap-2 rounded-full border border-green-500/20 bg-green-500/10 px-4 py-2">
-            <span className="h-2 w-2 rounded-full bg-green-400" />
-            <span className="text-sm font-medium text-green-300">API Status: Operational</span>
-          </div>
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
             Integrating Developer-First
             <span className="mt-2 block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">Crypto Payment Rails</span>
