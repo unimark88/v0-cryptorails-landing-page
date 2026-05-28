@@ -3,7 +3,7 @@ import Link from "next/link";
 
 const faqs = [
   {
-    category: "Getting Started",
+    category: "What are crypto payment rails and how do they work?",
     icon: "🚀",
     questions: [
       {
@@ -21,7 +21,7 @@ const faqs = [
     ]
   },
   {
-    category: "Payments & Currencies",
+    category: "How secure is a non-custodial crypto payment infrastructure?",
     icon: "💰",
     questions: [
       {
@@ -43,7 +43,7 @@ const faqs = [
     ]
   },
   {
-    category: "How It Works",
+    category: "How do CryptoRails fees compare to traditional merchant gateways?",
     icon: "⚙️",
     questions: [
       {
@@ -61,7 +61,7 @@ const faqs = [
     ]
   },
   {
-    category: "Security & Compliance",
+    category: "Can these crypto rails integrate with corporate accounting software?",
     icon: "🔒",
     questions: [
       {
@@ -241,8 +241,8 @@ export default function FAQPage() {
             <QuestionIcon className="h-20 w-20" />
           </div>
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
-            Frequently Asked
-            <span className="mt-2 block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">Questions</span>
+            Frequently Asked Questions
+            <span className="mt-2 block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">About Crypto Rails</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-400">
             Everything you need to know about CryptoRails. Can not find what you are looking for? Our team is always happy to help.
