@@ -33,10 +33,6 @@ const faqs = [
         answer: "We implement enterprise-grade security: encrypted key storage, multi-signature wallet support, hardware security modules (HSM), comprehensive audit logging, and 24/7 monitoring. Large balances can be protected with multi-sig requirements, meaning multiple approvals are needed for withdrawals."
       },
       {
-        question: "Do you store my private keys?",
-        answer: "Yes, but with bank-grade security. Private keys are encrypted at rest using industry-standard encryption, stored in secure enclaves, and never exposed through our API. For enterprises requiring custody of their own keys, we offer dedicated infrastructure options."
-      },
-      {
         question: "What happens if CryptoRails goes down?",
         answer: "Our infrastructure is designed for 99.99% uptime with redundancy across multiple providers. Even if our API is temporarily unavailable, funds in wallets remain safe on-chain. Once we're back, transaction history syncs automatically. We also provide a status page for real-time updates."
       },
