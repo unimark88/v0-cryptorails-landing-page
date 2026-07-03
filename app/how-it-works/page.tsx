@@ -23,7 +23,15 @@ export const metadata: Metadata = {
     title: "How CryptoRails Crypto Payment Gateway Works",
     description: "4 simple steps to accept and manage cryptocurrency payments: Generate wallets, receive payments, monitor transactions, and consolidate funds.",
     url: "https://cryptorails.tech/how-it-works",
+    siteName: "CryptoRails",
     type: "website",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "How CryptoRails Works" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "How CryptoRails Crypto Payment Gateway Works",
+    description: "4 simple steps to accept and manage cryptocurrency payments with CryptoRails.",
+    images: ["/og-image.png"],
   },
 };
 

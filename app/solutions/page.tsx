@@ -23,7 +23,15 @@ export const metadata: Metadata = {
     title: "Crypto Payment Solutions for Every Industry - CryptoRails",
     description: "Industry-specific cryptocurrency payment solutions for payment processors, exchanges, marketplaces, gaming platforms, and fintech companies.",
     url: "https://cryptorails.tech/solutions",
+    siteName: "CryptoRails",
     type: "website",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "CryptoRails Industry Solutions" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Crypto Payment Solutions for Every Industry - CryptoRails",
+    description: "Industry-specific cryptocurrency payment solutions for enterprises across every sector.",
+    images: ["/og-image.png"],
   },
 };
 

@@ -23,7 +23,15 @@ export const metadata: Metadata = {
     title: "CryptoRails Product - Enterprise Crypto Payment Gateway Features",
     description: "Explore segregated wallets, automated fund consolidation, and treasury management features for scalable crypto payment processing.",
     url: "https://cryptorails.tech/product",
+    siteName: "CryptoRails",
     type: "website",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "CryptoRails Product Features" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "CryptoRails Product - Enterprise Crypto Payment Gateway Features",
+    description: "Segregated wallets, automated fund consolidation, and treasury management for scalable crypto payments.",
+    images: ["/og-image.png"],
   },
 };
 

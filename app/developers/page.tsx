@@ -23,7 +23,15 @@ export const metadata: Metadata = {
     title: "CryptoRails Developer Documentation - Crypto Payment API",
     description: "Complete API documentation, SDK libraries, and integration guides for building with CryptoRails cryptocurrency payment infrastructure.",
     url: "https://cryptorails.tech/developers",
+    siteName: "CryptoRails",
     type: "website",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "CryptoRails Developer Documentation" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "CryptoRails Developer Documentation - Crypto Payment API",
+    description: "REST API reference, SDK libraries, and integration guides for CryptoRails.",
+    images: ["/og-image.png"],
   },
 };
 
