@@ -118,7 +118,15 @@ export const metadata: Metadata = {
     title: "Frequently Asked Questions - CryptoRails Crypto Payment Gateway",
     description: "Get answers to common questions about cryptocurrency payments, API integration, supported currencies, security, and more.",
     url: "https://cryptorails.tech/faq",
+    siteName: "CryptoRails",
     type: "website",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "CryptoRails FAQ" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Frequently Asked Questions - CryptoRails Crypto Payment Gateway",
+    description: "Answers about crypto payment rails, security, fees, and integration.",
+    images: ["/og-image.png"],
   },
 };
 
